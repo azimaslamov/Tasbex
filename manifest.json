@@ -1,0 +1,20 @@
+{
+  "name": "Tasbeh",
+  "short_name": "Tasbeh",
+  "description": "Zikr sanash ilovasi — oflayn ishlaydi.",
+  "lang": "uz",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#081317",
+  "theme_color": "#081317",
+  "icons": [
+    {
+      "src": "tasbex.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
